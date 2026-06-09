@@ -6,7 +6,7 @@ class InfoScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
+    return Scaffold( 
       appBar: AppBar(
         backgroundColor: const Color(0xFF1E3A8A),
         leading: IconButton(
